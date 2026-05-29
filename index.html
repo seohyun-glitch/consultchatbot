@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238B5CF6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura AI | 스마트 실시간 상담 솔루션</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="24시간 고객 응대, 맞춤형 챗봇 페르소나 설정, 초거대 언어 모델 기반의 스마트 AI 상담 솔루션 Aura AI를 직접 경험해보세요." />
+    <meta name="keywords" content="AI 챗봇, 고객 상담, 고객센터, AI 상담, 챗봇 솔루션, Gemini 챗봇" />
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Aura AI - 스마트 실시간 상담 솔루션" />
+    <meta property="og:description" content="초거대 언어 모델 기반의 24/7 스마트 AI 상담 챗봇 솔루션 Aura AI를 소개합니다." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts & Pretendard -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Decorative Glow Backgrounds -->
+    <div class="glow-bg glow-purple"></div>
+    <div class="glow-bg glow-blue"></div>
+
+    <div class="app-container">
+      <!-- Navbar -->
+      <nav class="navbar" id="app-nav">
+        <div class="container navbar-inner">
+          <div class="logo" id="nav-logo">
+            <i data-lucide="message-square" stroke-width="2.5"></i>
+            <span>Aura AI</span>
+          </div>
+
+          <div class="nav-actions">
+            <!-- Mode Badges -->
+            <div id="badge-demo" class="badge-mode badge-mock" title="API 키 없이 시뮬레이션 모드로 작동 중입니다.">
+              <i data-lucide="sparkles" size="14"></i>
+              <span>데모 모드</span>
+            </div>
+            <div id="badge-live" class="badge-mode badge-live" style="display: none;" title="실시간 AI API가 연결되었습니다.">
+              <span class="status-indicator"></span>
+              <span id="live-badge-text">실시간 연동 (Gemini)</span>
+            </div>
+            
+            <!-- Settings trigger button -->
+            <button id="btn-settings-trigger" class="btn-icon" title="AI 설정 열기" aria-label="Settings">
+              <i data-lucide="settings" size="20"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Landing Hero -->
+        <section class="hero">
+          <div class="container">
+            <span class="hero-tag">AURA CHATBOT v1.0</span>
+            
+            <h1 className="hero-title" class="hero-title">
+              고객의 질문을 이해하는<br />
+              <span>지능형 AI 상담 솔루션</span>
+            </h1>
+            
+            <p class="hero-desc">
+              초거대 언어 모델(LLM) 기반의 자연스러운 대화와 맞춤형 페르소나 설정으로 
+              비즈니스에 최적화된 24/7 실시간 고객 상담 서비스를 구축해 보세요.
+            </p>
+            
+            <div class="hero-cta">
+              <button id="btn-hero-chat" class="btn btn-primary">
+                <i data-lucide="message-square" size="18"></i>
+                무료 데모 체험하기
+              </button>
+              <button id="btn-hero-settings" class="btn btn-secondary">
+                <i data-lucide="sliders" size="18"></i>
+                AI 설정 및 연동
+              </button>
+            </div>
+            
+            <div class="features-grid">
+              <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                  <i data-lucide="clock" size="24"></i>
+                </div>
+                <h3>24/7 실시간 무중단 응대</h3>
+                <p>
+                  시간과 장소에 구애받지 않고 언제나 즉시 고객의 다양한 문의에 명확하고 친절한 답변을 제공합니다.
+                </p>
+              </div>
+              
+              <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                  <i data-lucide="sliders" size="24"></i>
+                </div>
+                <h3>맞춤형 페르소나 커스텀</h3>
+                <p>
+                  쇼핑몰 친절한 상담사, 금융 전문 컨설턴트, IT 기술 엔지니어 등 상황에 적합한 챗봇 톤앤매너를 직접 구성해 보세요.
+                </p>
+              </div>
+              
+              <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                  <i data-lucide="zap" size="24"></i>
+                </div>
+                <h3>강력한 API 연동</h3>
+                <p>
+                  Google Gemini, OpenAI 등 업계 표준 AI 모델을 직접 API Key 하나로 손쉽게 연결하고 활용할 수 있습니다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chat Experience Area -->
+        <section class="chat-section" id="chat-experience">
+          <div class="container">
+            <div class="glass-card chat-window">
+              <!-- Sidebar -->
+              <div class="chat-sidebar">
+                <div>
+                  <div class="sidebar-section-title">활성 상담 페르소나</div>
+                  <div class="persona-card">
+                    <div class="persona-card-header">
+                      <div class="persona-avatar">
+                        <i data-lucide="sparkles" size="14" style="color: #fff;"></i>
+                      </div>
+                      <span id="sidebar-persona-name" class="persona-name">친절한 Aura 상담원</span>
+                    </div>
+                    <p id="sidebar-persona-desc" class="persona-desc">고객의 눈높이에서 상냥하게 고민을 풀어드립니다.</p>
+                  </div>
+
+                  <div class="sidebar-section-title">자주 묻는 질문 (퀵스타트)</div>
+                  <div class="preset-chip-list" id="preset-list">
+                    <!-- Preset chips generated dynamically in app.js -->
+                  </div>
+                </div>
+
+                <div>
+                  <button id="btn-clear-sidebar" class="btn btn-secondary" style="width: 100%; gap: 6px;">
+                    <i data-lucide="refresh-cw" size="14"></i>
+                    대화 이력 초기화
+                  </button>
+                </div>
+              </div>
+
+              <!-- Main Chat Screen -->
+              <div class="chat-screen">
+                <!-- Header -->
+                <div class="chat-header">
+                  <div class="chat-status">
+                    <span class="status-indicator"></span>
+                    <div>
+                      <div class="chat-title">실시간 CS 상담원</div>
+                      <div id="chat-subtitle" class="chat-subtitle">데모 시스템 작동 중</div>
+                    </div>
+                  </div>
+                  
+                  <button id="btn-clear-header" class="btn btn-secondary" style="padding: 6px 12px; fontSize: 0.8rem; display: flex; gap: 4px;" title="채팅 비우기">
+                    <i data-lucide="refresh-cw" size="12"></i>
+                    비우기
+                  </button>
+                </div>
+
+                <!-- Messages -->
+                <div class="chat-messages" id="chat-messages-container">
+                  <!-- Messages rendered by app.js -->
+                </div>
+
+                <!-- Input Panel -->
+                <div class="chat-input-bar">
+                  <form id="chat-form" class="chat-input-form">
+                    <input 
+                      type="text" 
+                      id="chat-input-field" 
+                      class="chat-input"
+                      placeholder="문의하실 내용을 이곳에 입력하세요..."
+                      maxLength="1000"
+                      required
+                    />
+                    <button type="submit" id="btn-send-message" class="btn-send" title="전송" aria-label="Send message">
+                      <i data-lucide="send" size="18" style="color: #fff;"></i>
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer style="border-top: var(--glass-border); padding: 24px 0; text-align: center; font-size: 0.8rem; color: var(--text-muted); background: rgba(0,0,0,0.2);">
+        <div class="container">
+          <p>© 2026 Aura AI Inc. All rights reserved. Powered by Google Gemini & OpenAI.</p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal-overlay" style="display: none;">
+      <div class="modal-content glass-card">
+        <div class="modal-header">
+          <h2 class="modal-title">
+            <i data-lucide="sliders" stroke-width="2.5" size="20"></i>
+            AI 챗봇 설정
+          </h2>
+          <button id="btn-close-settings" class="btn-icon" aria-label="Close settings">
+            <i data-lucide="x" size="18"></i>
+          </button>
+        </div>
+
+        <form id="settings-form">
+          <div class="modal-body">
+            <!-- Provider -->
+            <div class="form-group">
+              <label>AI 엔진 제공자</label>
+              <div class="radio-group">
+                <div id="provider-card-mock" class="radio-card radio-card-active" data-provider="mock">
+                  <h4>데모 모드</h4>
+                  <p>키 입력 없음</p>
+                </div>
+                <div id="provider-card-gemini" class="radio-card" data-provider="gemini">
+                  <h4>Gemini</h4>
+                  <p>Google LLM</p>
+                </div>
+                <div id="provider-card-openai" class="radio-card" data-provider="openai">
+                  <h4>OpenAI</h4>
+                  <p>GPT-4o</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- API Key -->
+            <div id="api-key-group" class="form-group" style="display: none;">
+              <label id="api-key-label" for="api-key-input">Gemini API Key</label>
+              <input 
+                type="password"
+                id="api-key-input"
+                class="form-control"
+                placeholder="AIzaSy..."
+              />
+              <p id="api-key-notice" class="api-notice"></p>
+            </div>
+
+            <!-- Model Selection -->
+            <div id="model-select-group" class="form-group" style="display: none;">
+              <label for="model-select">작동 모델</label>
+              <select id="model-select" class="form-control" style="background: rgba(9, 9, 14, 0.9); cursor: pointer;">
+                <!-- Options populated dynamically based on provider -->
+              </select>
+            </div>
+
+            <!-- System Prompt (Persona) -->
+            <div class="form-group">
+              <label for="system-prompt-input">챗봇 페르소나 (System Prompt)</label>
+              <div id="prompt-preset-buttons" style="display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap;">
+                <!-- Preset buttons generated dynamically -->
+              </div>
+              <textarea 
+                id="system-prompt-input"
+                class="form-control"
+                rows="4"
+                placeholder="챗봇에게 성격이나 규칙을 부여하세요..."
+                style="resize: vertical;"
+              ></textarea>
+            </div>
+
+            <!-- Temperature -->
+            <div class="form-group">
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem;">
+                <label id="temperature-label" for="temperature-input">답변 다양성 (Temperature): 0.7</label>
+              </div>
+              <input 
+                type="range"
+                id="temperature-input"
+                min="0"
+                max="1"
+                step="0.1"
+                class="form-control"
+                style="padding: 0; cursor: pointer;"
+              />
+              <div style="display: flex; justify-content: space-between; font-size: 0.7rem; color: var(--text-muted);">
+                <span>일관되고 사실적인 대화 (0.0)</span>
+                <span>창의적이고 자유로운 대화 (1.0)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" id="btn-cancel-settings" class="btn btn-secondary">취소</button>
+            <button type="submit" class="btn btn-primary">저장 및 적용</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
